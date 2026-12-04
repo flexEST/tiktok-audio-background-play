@@ -14,4 +14,4 @@ The script makes the current page report itself as visible and stops some tab vi
 
 ## Limitations
 
-This is an unofficial experiment, not a guaranteed background player. It does not apply to TikTok's mobile app. TikTok updates and browser behavior can affect whether it works, and it cannot keep a tab playing if the browser suspends or closes it.
+It does not apply to TikTok's mobile app. TikTok updates and browser behavior can affect whether it works, and it cannot keep a tab playing if the browser suspends or closes it.
